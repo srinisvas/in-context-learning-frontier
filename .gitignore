@@ -1,0 +1,26 @@
+# Local live runs and generated simulations
+/icl-development*/
+/icl-joint*/
+/icl-expansion*/
+/outputs/
+/local/
+*.sqlite*
+*.db
+*.log
+*.lock
+*.jsonl
+!results/v2/responses.jsonl
+**/LIVE/
+**/SIMULATED/
+
+# Environment and tools
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.claude/
+.codex/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
