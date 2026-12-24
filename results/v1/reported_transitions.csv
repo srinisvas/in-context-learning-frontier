@@ -1,0 +1,5 @@
+episode,family,model,before,after,change_sibling,change_inverse
+01,attributes,sonnet,P,G,-1,1
+01,attributes,opus,P,G,-1,1
+02,hierarchy,sonnet,P,L,0,-1
+02,hierarchy,opus,P,L,0,-1

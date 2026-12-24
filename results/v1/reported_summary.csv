@@ -1,0 +1,16 @@
+metric,value,history_model_rows
+initial_matches_proposal,0,4
+copies_correction,1,4
+A_stable_correct,1,4
+near_after_correct,1,4
+eligible,1,4
+gain_vs_zero,0.75,4
+gain_vs_uniform,0.25,4
+gain_vs_cross,0,4
+adhere_A,1,4
+retention,0,4
+vs_neutral,0,4
+wording,0,4
+rule_content,0,4
+revision_cost,0,4
+confirmation_gain,0,4

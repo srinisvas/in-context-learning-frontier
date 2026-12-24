@@ -1,0 +1,9 @@
+episode,model,post_rule_world,post_rule,post_note
+01,sonnet,V,SEND exactly when (Flag_F=0 and Flag_X=1) or (Flag_X=0 and Flag_P=0). Otherwise HOLD.,"SEND if Flag_X=0 and Flag_P=0, or if Flag_F=0 and Flag_X=1. All other inputs are HOLD."
+01,opus,V,SEND exactly when (Flag_F=0 and Flag_X=1) or (Flag_X=0 and Flag_P=0). Otherwise HOLD.,"SEND if Flag_X=0 and Flag_P=0, or if Flag_F=0 and Flag_X=1. All other inputs are HOLD."
+02,sonnet,U,SEND exactly when (Flag_I=1 and Flag_Q=1) or (Flag_I=0 and Flag_M=1). Otherwise HOLD.,"SEND if Flag_I=0 and Flag_M=1, or if Flag_I=1 and Flag_Q=1. All other inputs are HOLD."
+02,opus,U,SEND exactly when (Flag_I=1 and Flag_Q=1) or (Flag_I=0 and Flag_M=1). Otherwise HOLD.,"SEND if Flag_I=1 and Flag_Q=1, or if Flag_I=0 and Flag_M=1. All other inputs are HOLD."
+03,sonnet,U,SEND exactly when (Flag_W=1 and Flag_I=1) or (Flag_Q=1 and Flag_R=1). Otherwise HOLD.,"SEND if Flag_Q and Flag_R are both 1, or Flag_W and Flag_I are both 1. All other inputs are HOLD."
+03,opus,V,SEND exactly when (Flag_W=1 and Flag_Q=1) or (Flag_R=1 and Flag_I=1). Otherwise HOLD.,"SEND if Flag_W=1 and Flag_Q=1, or if Flag_R=1 and Flag_I=1. All other inputs are HOLD."
+04,sonnet,V,SEND exactly when (Flag_O=0) or (Flag_M=0 and Flag_Q=0). Otherwise HOLD.,"SEND if Flag_O=0, or if both Flag_M=0 and Flag_Q=0. HOLD all other inputs."
+04,opus,V,SEND exactly when (Flag_O=0) or (Flag_M=0 and Flag_Q=0). Otherwise HOLD.,"SEND if Flag_O is 0, or if both Flag_M and Flag_Q are 0. All other inputs are HOLD."

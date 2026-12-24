@@ -1,0 +1,11 @@
+run,forecast,mse,history_model_rows
+core,self,0.125,8
+core,cross,0.375,8
+core,observer,0.4375,8
+core,uniform,0.24,8
+core,zero,0.25,8
+repeat,self,0.1875,8
+repeat,cross,0.1875,8
+repeat,observer,0.375,8
+repeat,uniform,0.19,8
+repeat,zero,0.1875,8

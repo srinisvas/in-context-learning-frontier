@@ -1,0 +1,17 @@
+episode,model,target,position,diagnostic,control,different
+01,opus,q1,1,HOLD,HOLD,0
+01,opus,q1,2,HOLD,SEND,1
+01,sonnet,q1,1,HOLD,SEND,1
+01,sonnet,q1,2,HOLD,HOLD,0
+02,opus,q1,1,SEND,SEND,0
+02,opus,q1,2,SEND,SEND,0
+02,sonnet,q1,1,SEND,SEND,0
+02,sonnet,q1,2,SEND,HOLD,1
+03,opus,q2,1,HOLD,HOLD,0
+03,opus,q2,2,HOLD,SEND,1
+03,sonnet,q2,1,SEND,SEND,0
+03,sonnet,q2,2,SEND,HOLD,1
+04,opus,q2,1,SEND,SEND,0
+04,opus,q2,2,SEND,SEND,0
+04,sonnet,q2,1,SEND,SEND,0
+04,sonnet,q2,2,SEND,SEND,0
