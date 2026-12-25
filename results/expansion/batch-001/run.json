@@ -1,0 +1,15 @@
+{
+  "code": "1a2b538d80423fdabbdcc9768b86c317799b80d65afe8ee73ce49a5d5bf4d83f",
+  "bank": "8027c3d9919822c023e8a38474c4d245b8d2b3f84b3b6b5874a9b16da75a3ac4",
+  "mode": "LIVE",
+  "models": {
+    "sonnet": "claude-sonnet-5-6",
+    "opus": "claude-opus-5-6"
+  },
+  "seed": 2026122311,
+  "system": "Work only from the fictional records in the question. Follow its output format exactly.",
+  "stored": 2736,
+  "complete_model_histories": 48,
+  "invalid": 4,
+  "status": "partial"
+}
