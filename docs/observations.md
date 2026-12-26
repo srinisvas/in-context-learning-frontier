@@ -1,5 +1,7 @@
 # Pilot observations
 
+The [24-history expansion analysis](expansion-batch-001.md) contains the subsequent results and sensitivity analysis. The observations below preserve the original development-stage evidence.
+
 These observations motivated the larger study. The same four V2 histories appear in both the independent and joint evaluations. They are too few to establish model differences or dismiss a hypothesis.
 
 ## V1 · Explicit candidate policies

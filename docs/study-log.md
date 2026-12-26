@@ -8,6 +8,7 @@
 | 2026-12-22 | Joint V2, 32 further calls | Compare two probes within one response. Include equal-label controls to check whether the model simply alternates labels. |
 | 2026-12-23 | Expand all six questions | Preserve all hypotheses. Add repeat reports and repeated exact joint prompts, fixed-label companions and a target-only condition. Use fresh histories. |
 | 2026-12-24 | Establish a reproducible archive | Deduplicate V2 logs, recompute pilot tables, reconstruct the task bank, verify simulation and separate observed data from synthetic checks. |
+| 2026-12-25 | Stop expansion after 24 histories | 2,736 stored calls, 48 complete model-history rows, 4 malformed responses. Interim observations informed the stopping decision. The original bank is unchanged. [Checkpoint data](../results/expansion/batch-001) and [analysis](expansion-batch-001.md) are exploratory. |
 
 ## Decisions for the next analysis
 

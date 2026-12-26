@@ -2,6 +2,10 @@
 
 **Initial archive status** · Offline verification only. The 128-history bank regenerated exactly and shared no equivalent training history with the four V2 pilots under the bank's symmetry checks. A complete synthetic run exercised 14,592 jobs with 256 complete model-history combinations and zero parsing failures. Those counts describe a software test. No synthetic performance measures are included in the research results.
 
+## Completed exploratory checkpoint
+
+[Batch 001](batch-001) contains 24 histories, 2,736 stored responses and 48 complete model-history combinations. The original 128-history manifest remains unchanged, so the snapshot status is partial relative to that larger bank. Read the [analysis](../../docs/expansion-batch-001.md) before beginning new collection. Recompute its tables with `python -m tools.analyze_checkpoint`.
+
 ## Export a live checkpoint
 
 Run at the repository root after pausing or finishing collection. The following command reads the default database in `icl-expansion/LIVE`.
